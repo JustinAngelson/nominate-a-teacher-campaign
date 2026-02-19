@@ -1,0 +1,82 @@
+Create a responsive landing page for a community campaign called ‘Nominate a Teacher’, hosted by Tidy Transformations, a professional organizing company.
+The goal is to let local community members nominate their favorite teacher to receive a Tower Garden – Green Bronx Machine Bundle (valued at $1,335).
+
+The page should reflect Tidy Transformations’ existing brand identity and visual design as seen on their website: https://www.tidytransformationsva.com
+.
+I will upload a screenshot for visual reference — please match the typography, color palette, and styling cues (like button shapes, layout, and tone).
+
+Page Structure:
+
+Hero Section
+
+Headline: “Nominate a Local Teacher for a Tower Garden!”
+
+Subheadline: “Celebrate educators and support healthy, green classrooms.”
+
+Primary CTA: “Nominate Now” (scrolls to form)
+
+About the Campaign
+
+Short paragraph introducing the campaign and Tidy Transformations' mission to give back.
+
+Link to Green Bronx Machine Foundation: https://greenbronxmachine.org
+
+How It Works
+
+Step-by-step: Nominate → Share & Vote → Winner Announced → Prize Delivered
+
+Simple icons or visual divs for each step
+
+Prize Highlight
+
+Use a styled content block or card to list what’s included in the Tower Garden prize
+
+Mention that $50 of each bundle supports the nonprofit cause
+
+Contest Timeline
+
+Clearly lay out these dates:
+
+Nominations Open: Jan 8
+
+Voting Period: Jan 15–Feb 5
+
+Winner Announced: Feb 7
+
+Prize Delivery: Feb 12–20
+
+Nomination Form
+
+Create placeholders for:
+
+Nominator Name & Email
+
+Teacher/School Name
+
+Why they deserve to win (short paragraph)
+
+Leave a space or container where we can embed a live Zoho or Typeform form later
+
+Past Transformations / Testimonials
+
+Placeholder testimonial block or photo carousel
+
+Headline: “See What’s Possible with Tidy Transformations”
+
+Final CTA + Footer
+
+Reinforce urgency and inspiration: “Honor a Hero in Your Community”
+
+Add simple footer with brand logo, contact links, social icons, and newsletter opt-in form
+
+Design Notes:
+
+Match all styles and layout cues from https://www.tidytransformationsva.com
+
+Do not use any flashy or corporate styles — keep it warm, clean, and calming
+
+Prioritize readability, elegance, and accessibility
+
+Mobile responsiveness is required
+
+Include inline comments for any sections that should be customized or embedded later (e.g. forms, analytics, video blocks)

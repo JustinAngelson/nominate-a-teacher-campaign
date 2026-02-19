@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Tidy Transformations Brand Colors - matching tidytransformationsva.com */
+  /* Navy Blue for text */
+  --foreground: 222 47% 11%;
+  /* Clean white background */
+  --background: 0 0% 100%;
+  
+  /* Coral Red (CTA buttons) - #F26B5B salmon/coral from brand */
+  --primary: 6 85% 65%;
+  --primary-foreground: 0 0% 100%;
+  
+  /* Navy Blue (Brand text color) - #1E3A5F */
+  --secondary: 215 55% 25%;
+  --secondary-foreground: 0 0% 100%;
+
+  /* Light gray for section backgrounds */
+  --muted: 210 20% 98%;
+  --muted-foreground: 215 16% 47%;
+  
+  /* Soft accent */
+  --accent: 210 20% 96%;
+  --accent-foreground: 215 55% 25%;
+
+  /* Card styling */
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --card-border: 214 32% 91%;
+
+  /* Popover */
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --popover-border: 214 32% 91%;
+
+  /* Sidebar (not used but required) */
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 222 47% 11%;
+  --sidebar-border: 214 32% 91%;
+  --sidebar-primary: 6 85% 65%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 210 20% 96%;
+  --sidebar-accent-foreground: 215 55% 25%;
+  --sidebar-ring: 6 85% 65%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 6 85% 65%;
+
+  --chart-1: 6 85% 65%;
+  --chart-2: 215 55% 25%;
+  --chart-3: 150 60% 50%;
+  --chart-4: 45 90% 60%;
+  --chart-5: 280 60% 60%;
+  
+  --radius: 0.5rem;
+
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-slate-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+
+  .premium-shadow {
+    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1), 0 0 20px -10px rgba(0,0,0,0.05);
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Brand accent bar */
+.brand-accent-bar {
+  @apply w-1 h-4 bg-primary rounded-full mr-2;
+}
